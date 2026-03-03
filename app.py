@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 # Title
-st.title("🚀 My First Streamlit Dashboard")
+st.title("🚀 Vivek Joshi's first Dashboard")
 st.write("Built with Python + Streamlit")
 
 # Sidebar
